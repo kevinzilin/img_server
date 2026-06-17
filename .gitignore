@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+
+requests/
+downloads/
+.test_requests/
+.test_requests*/
+.test_downloads/
+.test_downloads*/
+.test_upload*
+.test_large*
